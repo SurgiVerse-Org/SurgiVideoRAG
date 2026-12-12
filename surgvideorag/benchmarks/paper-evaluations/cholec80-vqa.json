@@ -1,0 +1,77 @@
+{
+  "annotation_sha256": "7ad6bc84a558f7563a3ce83bd9584f0eddf4def60ef0e0345e731da138a89a15",
+  "validation_videos": [
+    5,
+    11,
+    12,
+    17,
+    19,
+    26,
+    27,
+    31
+  ],
+  "training_questions": 34086,
+  "validation_questions": 9096,
+  "validation_frames": 4548,
+  "phase_annotations_matched": 4876,
+  "method": "L2-normalized frozen features, separate ridge classifier per normalized question template, alpha=1; question-only uses the training answer mode per template",
+  "pools": {
+    "dinov3": "cls",
+    "videoprism": "vp_mean",
+    "surgmotion": "max"
+  },
+  "metrics": {
+    "question_only": {
+      "correct": 7582,
+      "accuracy": 0.8335532102022867,
+      "video_bootstrap_ci95": [
+        0.7920031258140141,
+        0.8638969865655174
+      ],
+      "gain_over_question_only_pp": 0.0,
+      "paired_gain_ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "dinov3": {
+      "correct": 8131,
+      "accuracy": 0.8939094107299912,
+      "video_bootstrap_ci95": [
+        0.8822594625830685,
+        0.9046548234765011
+      ],
+      "gain_over_question_only_pp": 6.035620052770448,
+      "paired_gain_ci95_pp": [
+        3.2049285799357174,
+        9.452280458644454
+      ]
+    },
+    "videoprism": {
+      "correct": 7788,
+      "accuracy": 0.8562005277044855,
+      "video_bootstrap_ci95": [
+        0.8323260573615994,
+        0.875
+      ],
+      "gain_over_question_only_pp": 2.2647317502198767,
+      "paired_gain_ci95_pp": [
+        0.9234726222716979,
+        4.114595614241924
+      ]
+    },
+    "surgmotion": {
+      "correct": 7955,
+      "accuracy": 0.8745602462620933,
+      "video_bootstrap_ci95": [
+        0.8559109874826147,
+        0.8867257916217414
+      ],
+      "gain_over_question_only_pp": 4.100703605980651,
+      "paired_gain_ci95_pp": [
+        2.0386876540868575,
+        6.549678695007414
+      ]
+    }
+  }
+}

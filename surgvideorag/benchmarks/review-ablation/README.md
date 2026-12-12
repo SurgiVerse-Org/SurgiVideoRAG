@@ -5,6 +5,8 @@ with seed `20261128`. The manifest records the exact eligible query IDs and
 protocol hash. Local still coverage leaves 385 of the 400 sampled queries,
 spanning all 40 held-out operations; the same eligible set is used throughout.
 
+For each picture from the current operation, we retrieved five examples from earlier operations. Each retrieved example had a picture and a surgical-step label. We kept the five examples fixed across tests. The AI always saw the current picture and, depending on the test, also saw the retrieved pictures, the retrieved labels, both, or neither. The shuffled-label control showed the retrieved pictures with scrambled labels.
+
 | condition | query still | five reference labels | five reference stills |
 | --- | --- | --- | --- |
 | `query_only` | yes | no | no |

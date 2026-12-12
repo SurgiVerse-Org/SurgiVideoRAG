@@ -7,6 +7,8 @@ The frozen Cholec80 four-condition reviewer ablation, including repeat spread,
 video-bootstrap comparison to top-1 retrieval, shuffled-label control, additional calculations, cached responses, and run
 instructions, is documented in [`review-ablation/README.md`](review-ablation/README.md).
 
+The manuscript's Cholec80-VQA, M2CAI16 nested ridge and SSG-VQA results are documented in [`paper-evaluations/README.md`](paper-evaluations/README.md).
+
 ## Harnesses
 
 | File | What it does |

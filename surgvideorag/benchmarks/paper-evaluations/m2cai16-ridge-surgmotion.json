@@ -1,0 +1,79 @@
+{
+  "n_queries": 92,
+  "videos": 25,
+  "encoder": "surgmotion",
+  "pool": "max",
+  "protocol": "nested five-fold video-grouped CV on QA-bearing videos; the whole outer test fold is excluded from ridge fitting, hyperparameter selection, and retrieval bank",
+  "raw_cosine_top1_accuracy_outer_cv": 0.7391304347826086,
+  "ridge_adapted_top1_accuracy_outer_cv": 0.8369565217391305,
+  "raw_cosine_macro_phase_recall_outer_cv": 0.585421888053467,
+  "ridge_macro_phase_recall_outer_cv": 0.7557783347257031,
+  "per_phase_recall": {
+    "TrocarPlacement": {
+      "n": 35,
+      "raw_cosine_recall": 1.0,
+      "ridge_recall": 1.0
+    },
+    "CalotTriangleDissection": {
+      "n": 19,
+      "raw_cosine_recall": 0.631578947368421,
+      "ridge_recall": 0.9473684210526315
+    },
+    "ClippingCutting": {
+      "n": 14,
+      "raw_cosine_recall": 0.7142857142857143,
+      "ridge_recall": 0.6428571428571429
+    },
+    "GallbladderDissection": {
+      "n": 18,
+      "raw_cosine_recall": 0.5,
+      "ridge_recall": 0.6111111111111112
+    },
+    "CleaningCoagulation": {
+      "n": 3,
+      "raw_cosine_recall": 0.0,
+      "ridge_recall": 0.6666666666666666
+    },
+    "GallbladderRetraction": {
+      "n": 3,
+      "raw_cosine_recall": 0.6666666666666666,
+      "ridge_recall": 0.6666666666666666
+    }
+  },
+  "ridge_minus_cosine_percentage_points": 9.782608695652184,
+  "paired_video_cluster_bootstrap_95_ci_pp": [
+    2.3255813953488373,
+    18.085106382978726
+  ],
+  "paired_ridge_wins": 10,
+  "paired_ridge_losses": 1,
+  "paired_ties": 81,
+  "selected_settings_by_outer_fold": [
+    {
+      "alpha": 1.0,
+      "balanced": true,
+      "strength": 0.1
+    },
+    {
+      "alpha": 10.0,
+      "balanced": true,
+      "strength": 0.03
+    },
+    {
+      "alpha": 1.0,
+      "balanced": true,
+      "strength": 0.03
+    },
+    {
+      "alpha": 1.0,
+      "balanced": true,
+      "strength": 0.03
+    },
+    {
+      "alpha": 1.0,
+      "balanced": false,
+      "strength": 0.03
+    }
+  ],
+  "note": "Diagnostic cross-validation on the 27-video training subset only; not official test-set performance. Luna labels are not used in ridge selection."
+}
