@@ -3,7 +3,7 @@
 
 <a href="https://arxiv.org/abs/2602.05638"><img src='https://img.shields.io/badge/arXiv-2602.05638-b31b1b' alt='arXiv'></a>
 <a href="https://github.com/SurgiVerse-Org/SurgiVideoRAG"><img src='https://img.shields.io/badge/GitHub-Repository-blue' alt='GitHub'></a>
-<a href="https://huggingface.co/georgtawadrous/SurgiVideoRAG"><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-yellow' alt='HuggingFace'></a>
+<a href="https://huggingface.co/SurgiVerse/SurgiVideoRAG"><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-yellow' alt='HuggingFace'></a>
 <a href="https://surgiverse-web.vercel.app/publications"><img src='https://img.shields.io/badge/SurgiVerse-Publications-4A90D9' alt='Publications'></a>
 
 </div>
@@ -166,7 +166,7 @@ python -m surgiverse.verify
 
 All learned heads are published as portable safetensors bundles:
 
-**Repository**: [georgtawadrous/SurgiVideoRAG](https://huggingface.co/georgtawadrous/SurgiVideoRAG)
+**Repository**: [SurgiVerse/SurgiVideoRAG](https://huggingface.co/SurgiVerse/SurgiVideoRAG)
 
 | Contents | Description |
 | --- | --- |
@@ -195,7 +195,7 @@ config, weights = load_bundle("surgmotion/fold-0")
 ```python
 from huggingface_hub import snapshot_download
 
-path = snapshot_download("georgtawadrous/SurgiVideoRAG")
+path = snapshot_download("SurgiVerse/SurgiVideoRAG")
 print(path)
 ```
 
@@ -279,6 +279,6 @@ If you find SurgiVideoRAG useful, please cite:
 
 **SurgiVideoRAG Research**
 
-[GitHub](https://github.com/SurgiVerse-Org/SurgiVideoRAG) | [HuggingFace](https://huggingface.co/georgtawadrous/SurgiVideoRAG) | [Publications](https://surgiverse-web.vercel.app/publications)
+[GitHub](https://github.com/SurgiVerse-Org/SurgiVideoRAG) | [HuggingFace](https://huggingface.co/SurgiVerse/SurgiVideoRAG) | [Publications](https://surgiverse-web.vercel.app/publications)
 
 </div>
