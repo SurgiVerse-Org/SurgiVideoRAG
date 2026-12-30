@@ -8,7 +8,7 @@
 
 </div>
 
-![Main](assets/main.png)
+![SurgiVideoRAG Cover](assets/cover-banner.jpg)
 
 **SurgiVideoRAG** is a retrieval-augmented question answering system over surgical video. A frame is embedded with a surgical video foundation model (DINOv3-L, SurgMotion-L, or VideoPrism-L), retrieved against a vector store of captioned clips, augmented with stored captions and QA context, and answered by a frontier vision-language model. All learned heads (ridge classifiers, ridge rerankers, and attention heads) are published on HuggingFace as portable safetensors bundles.
 
