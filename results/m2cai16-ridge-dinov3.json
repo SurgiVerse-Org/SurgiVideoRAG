@@ -1,0 +1,77 @@
+{
+  "n_queries": 92,
+  "videos": 25,
+  "protocol": "nested five-fold video-grouped CV on QA-bearing videos; the whole outer test fold is excluded from ridge fitting, hyperparameter selection, and retrieval bank",
+  "raw_cosine_top1_accuracy_outer_cv": 0.5978260869565217,
+  "ridge_adapted_top1_accuracy_outer_cv": 0.7934782608695652,
+  "raw_cosine_macro_phase_recall_outer_cv": 0.6455583402951823,
+  "ridge_macro_phase_recall_outer_cv": 0.8097465886939572,
+  "per_phase_recall": {
+    "TrocarPlacement": {
+      "n": 35,
+      "raw_cosine_recall": 0.6285714285714286,
+      "ridge_recall": 0.8
+    },
+    "CalotTriangleDissection": {
+      "n": 19,
+      "raw_cosine_recall": 0.7368421052631579,
+      "ridge_recall": 0.9473684210526315
+    },
+    "ClippingCutting": {
+      "n": 14,
+      "raw_cosine_recall": 0.2857142857142857,
+      "ridge_recall": 1.0
+    },
+    "GallbladderDissection": {
+      "n": 18,
+      "raw_cosine_recall": 0.5555555555555556,
+      "ridge_recall": 0.4444444444444444
+    },
+    "CleaningCoagulation": {
+      "n": 3,
+      "raw_cosine_recall": 0.6666666666666666,
+      "ridge_recall": 0.6666666666666666
+    },
+    "GallbladderRetraction": {
+      "n": 3,
+      "raw_cosine_recall": 1.0,
+      "ridge_recall": 1.0
+    }
+  },
+  "ridge_minus_cosine_percentage_points": 19.565217391304344,
+  "paired_video_cluster_bootstrap_95_ci_pp": [
+    4.081632653061225,
+    35.55555555555556
+  ],
+  "paired_ridge_wins": 23,
+  "paired_ridge_losses": 5,
+  "paired_ties": 64,
+  "selected_settings_by_outer_fold": [
+    {
+      "alpha": 0.01,
+      "balanced": true,
+      "strength": 0.1
+    },
+    {
+      "alpha": 0.01,
+      "balanced": true,
+      "strength": 0.1
+    },
+    {
+      "alpha": 0.01,
+      "balanced": true,
+      "strength": 0.3
+    },
+    {
+      "alpha": 0.01,
+      "balanced": true,
+      "strength": 0.03
+    },
+    {
+      "alpha": 0.01,
+      "balanced": true,
+      "strength": 0.3
+    }
+  ],
+  "note": "Diagnostic cross-validation on the 27-video training subset only; not official test-set performance. Luna labels are not used in ridge selection."
+}
